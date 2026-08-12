@@ -1,8 +1,8 @@
 \version "2.26.0"
-
+#(set-default-paper-size "a6" 'landscape)
 \header {
-  title = "Untitled"
-  composer = "Composer"
+  title = "Piano Man"
+  composer = "Billy Joel"
 }
 
 global = {
